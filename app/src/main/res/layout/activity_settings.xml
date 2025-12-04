@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/darkPurple"
+    tools:context=".SettingsActivity">
+
+    <!-- Guardian Email Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Guardian Email for Alerts"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edt_guardian_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Enter guardian\'s email"
+        android:inputType="textEmailAddress"
+        android:backgroundTint="@color/greyText"
+        android:textColor="@color/white"/>
+
+    <!-- Emergency Contact Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Emergency Contact for Calls/SMS"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <EditText
+        android:id="@+id/edt_contact_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Enter contact\'s name"
+        android:inputType="textPersonName"
+        android:backgroundTint="@color/greyText"
+        android:textColor="@color/white"/>
+
+    <EditText
+        android:id="@+id/edt_contact_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Enter 10-digit phone number"
+        android:inputType="phone"
+        android:maxLength="10"
+        android:backgroundTint="@color/greyText"
+        android:textColor="@color/white"/>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btn_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save All Settings"
+        android:backgroundTint="@color/actionGreen"        
+        android:textColor="@color/white"/>
+
+</LinearLayout>

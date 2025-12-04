@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HerShield</string>
+    <string name="tagline">सखी हैं तो रुकें क्यों ?</string>
+    <string name="sakhi_1_0">Sakhi 1.0</string>
+
+    <!-- The 'sms_number' array has been removed as it will be replaced by user input stored in Firebase. -->
+
+    <string name="google_maps_key">AIzaSyC3gIGtAgxSosRHBn9Wq3TXnWATPDB2Faw</string>
+</resources>

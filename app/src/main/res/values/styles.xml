@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Original App Theme (can be used for specific activities if needed) -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <!-- New Dark, No-Action-Bar Theme for the main app -->
+    <style name="Theme.App.Dark" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/darkPurple</item>
+        <item name="colorPrimaryVariant">@color/lightPurple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/sosRed</item>
+        <item name="colorSecondaryVariant">@color/actionGreen</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/darkPurple</item>
+        <!-- Customize your theme here. -->
+        <item name="android:windowBackground">@color/darkPurple</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/darkPurple</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/sakhilogo</item>
+        <item name="postSplashScreenTheme">@style/Theme.App.Dark</item>
+    </style>
+
+</resources>

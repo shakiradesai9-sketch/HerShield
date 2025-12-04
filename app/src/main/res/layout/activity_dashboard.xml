@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f2f2f2"
+    tools:context=".DashboardActivity">
+
+    <TextView
+        android:id="@+id/welcome_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="In case of emergency, press the button below"
+        android:textSize="18sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_centerHorizontal="true"
+        android:layout_above="@+id/btn_sos_wrapper"
+        android:layout_marginBottom="48dp"
+        android:gravity="center"/>
+
+    <FrameLayout
+        android:id="@+id/btn_sos_wrapper"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_centerInParent="true">
+
+        <Button
+            android:id="@+id/btn_sos"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/sos_button_background"
+            android:text="SOS"
+            android:textColor="@android:color/white"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- ✅ FIX: This Button was missing from your layout file. Adding it will solve the error. -->
+    <Button
+        android:id="@+id/btn_manage_contacts"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"
+        android:text="Manage Emergency Contacts"
+        android:textColor="#333333" />
+
+</RelativeLayout>
